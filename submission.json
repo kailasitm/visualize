@@ -1,0 +1,6 @@
+{
+  "prompt": "Cinematic wide-angle landscape photograph, golden hour lighting, depicting a hillside covered in winding narrow footpaths. Each individual path clearly slopes upward from left to right when viewed locally. However, the overall mountain terrain slopes downward from left to right when viewed as a whole. Both the upward direction of paths and the downward slope of the mountain are simultaneously visible and unmistakable in a single frame. The viewer’s eye is pulled upward along paths but downward across the landscape at the same time. Mood: subtle unease, spatial contradiction that feels physically real. Color palette: warm amber sunlight, deep green vegetation, soft blue distant haze. Photorealistic style. No text, no labels, no arrows, no diagrams, no symbols.",
+  "model": "Banana (Gemini Imagen)",
+  "paradox": "Simpson's Paradox",
+  "visual_logic": "Each small path slopes upward while the overall mountain slopes downward, making local and global trends contradict within the same landscape"
+}
